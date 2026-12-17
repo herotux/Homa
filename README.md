@@ -23,3 +23,7 @@ buying me a coffee! Your support helps me maintain and improve this project.
 
 
 *Based on [Simple SMS Messenger](https://github.com/SimpleMobileTools/Simple-SMS-Messenger), [Fossify Messages](https://github.com/FossifyOrg/Messages).*
+
+## Licensing note for bank assets
+
+Homa as a whole remains licensed under GNU GPL-3.0. The original bank registry and the bank vector drawables authored by the repository owner are separately licensed under MIT; see [BANK_ASSETS_LICENSE.md](BANK_ASSETS_LICENSE.md) and [LICENSE-BANK-ASSETS-MIT](LICENSE-BANK-ASSETS-MIT). This separate permission does not relicense upstream-derived code or third-party materials.
