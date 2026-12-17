@@ -1,3 +1,8 @@
+/*
+ * Original offline Iranian bank registry for Homa.
+ * Copyright (c) 2026 Hamid Saidy.
+ * Licensed under the MIT License; see LICENSE-BANK-ASSETS-MIT and BANK_ASSETS_LICENSE.md.
+ */
 package com.goodwy.smsmessenger.helpers
 
 /** Offline registry for conservative Iranian bank identification. */
